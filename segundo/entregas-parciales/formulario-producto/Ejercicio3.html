@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 3</title>
+</head>
+<body>
+
+<h1>Informacion producto</h1>
+
+<form action="/app/postEj3" method="POST">
+    <table>
+        <tr>
+            <td>
+                <label for="nomAlumno">Nombre</label>
+            </td>
+            <td>
+                <input name="nombre" id="nomAlumno" required>
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <label for="apeDescripcion">Descripcion </label>
+            </td>
+            <td>
+                <input name="descripcion" id="apeDescripcion" required>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <label for="apePrecio">Precio</label>
+            </td>
+            <td>
+                <input name="precio" id="apePrecio" required>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <label for="appCategoría">Categoría</label>
+            </td>
+            <td>
+                <input name="categoria" id="appCategoría" required>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <label for="apeSKU">SKU (Número de Referencia de Stock) </label>
+            </td>
+            <td>
+                <input name="sku" id="apeSKU" required>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <label for="apeDisponibilidad">Disponibilidad (Cantidad en stock) </label>
+            </td>
+            <td>
+                <input name="disponibilidad" id="apeDisponibilidad" required>
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <label for="apeLanzamiento">Fecha de lanzamiento </label>
+            </td>
+            <td>
+                <input name="fechaLanzamiento" id="apeLanzamiento" required>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <button>Enviar</button>
+            </td>
+        </tr>
+    </table>
+</form>
+</body>
+</html>
